@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Azure Forge — Practice smarter. Pass harder.</title>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate icon" href="/assets/favicon.ico" />
+    <link rel="mask-icon" href="/assets/azure-forge-mark.svg" color="#38bdf8" />
+    <link rel="stylesheet" href="/assets/styles.css" />
+
+    <!-- 1) Bootstrap (plain scripts; must load before JSX) -->
+    <script src="/scripts/theme.js"></script>
+    <script src="/scripts/url.js"></script>
+
+    <!-- 2) Libraries -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/react@18/umd/react.production.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@babel/standalone/babel.min.js"></script>
+  </head>
+
+  <body class="min-h-screen">
+    <div id="root"></div>
+
+    <!-- 3) App utilities (plain JS or JSX as needed) -->
+    <script src="/scripts/constants.js"></script>
+    <script src="/scripts/bankLoader.js"></script>
+    <script src="/scripts/utils.js"></script>
+
+    <!-- 4) React components (load ONCE, in order) -->
+    <script type="text/babel" data-presets="react,env" src="/scripts/components/Timer.jsx"></script>
+    <script type="text/babel" data-presets="react,env" src="/scripts/components/ResultPill.jsx"></script>
+    <script type="text/babel" data-presets="react,env" src="/scripts/components/Header.jsx"></script>
+    <script type="text/babel" data-presets="react,env" src="/scripts/components/Home.jsx"></script>
+    <script type="text/babel" data-presets="react,env" src="/scripts/components/Donate.jsx"></script>
+    <script type="text/babel" data-presets="react,env" src="/scripts/components/Feedback.jsx"></script>
+    <script type="text/babel" data-presets="react,env" src="/scripts/components/Review.jsx"></script>
+    <script type="text/babel" data-presets="react,env" src="/scripts/components/Simulation.jsx"></script>
+    <script type="text/babel" data-presets="react,env" src="/scripts/components/Exam.jsx"></script>
+    <script type="text/babel" data-presets="react,env" src="/scripts/App.jsx"></script>
+
+    <!-- 5) Mount -->
+    <script type="text/babel">
+      const root = ReactDOM.createRoot(document.getElementById('root'));
+      root.render(<window.App />);
+    </script>
+  </body>
+</html>

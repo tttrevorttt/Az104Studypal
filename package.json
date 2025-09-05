@@ -1,0 +1,23 @@
+{
+  "name": "az104studypal",
+  "version": "1.0.0",
+  "description": "blah blah blah Blah Blah Blah",
+  "main": "questions.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gorham-app-lab/Az104Studypal.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gorham-app-lab/Az104Studypal/issues"
+  },
+  "homepage": "https://github.com/gorham-app-lab/Az104Studypal#readme",
+  "devDependencies": {
+    "playwright": "^1.55.0"
+  }
+}

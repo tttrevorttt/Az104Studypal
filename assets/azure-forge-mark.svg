@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <!-- Anvil base -->
+  <path d="M8 34h20c2 0 4 .8 5.5 2.2L37 39h15a4 4 0 0 1 0 8H34l-6 8H14l4-8H8a6 6 0 0 1 0-12z" fill="url(#g)"/>
+  <!-- Horn / top plate -->
+  <path d="M12 26h34c4 0 8-3 8-7H32c-6 0-12 3-16 7z" fill="#34d399"/>
+  <!-- Spark -->
+  <path d="M49 10l1.5 3.5L54 15l-3.5 1.5L49 20l-1.5-3.5L44 15l3.5-1.5L49 10z" fill="#fbbf24"/>
+</svg>

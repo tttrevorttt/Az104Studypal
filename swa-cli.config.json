@@ -1,0 +1,11 @@
+{
+  "$schema": "https://aka.ms/azure/static-web-apps-cli/schema",
+  "configurations": {
+    "az104-studypal": {
+      "appLocation": ".",
+      "outputLocation": ".",
+      "appName": "az104-studypal",
+      "resourceGroup": "az104-studypal-rg"
+    }
+  }
+}
