@@ -3,9 +3,7 @@
   "configurations": {
     "az104-studypal": {
       "appLocation": ".",
-      "outputLocation": ".",
-      "appName": "az104-studypal",
-      "resourceGroup": "az104-studypal-rg"
+      "outputLocation": "."
     }
   }
 }
